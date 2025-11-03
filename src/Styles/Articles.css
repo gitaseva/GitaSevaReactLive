@@ -1,0 +1,33 @@
+ .ebooks-category {
+   border-radius: 6px;
+   background-color: #fff8e8;
+   border: 1px solid #fff;
+   padding: 25px 15px;
+   text-align: center;
+   margin: 0 0 60px;
+   box-shadow: 0 0 20px 0 #ffedc6;
+   width: 100%;
+   font-size: 25px;
+   height: auto;
+ }
+
+ .bgcolor {
+   background: #fff;
+ }
+
+ .label-authorname {
+   color: #472d1e;
+   font-weight: 400;
+   /* width: 75px; */
+   margin: 0;
+   font-family: ChanakyaUni;
+   font-size: 24px
+ }
+
+ .p-authorname {
+   font-family: ChanakyaUni;
+   font-size: 24px;
+   font-weight: 400;
+   color: #ff7e00;
+   margin: 0 0 5px 10px
+ }

@@ -1,0 +1,71 @@
+/* App.css */
+
+/* Basic container setup */
+.scroll-container {
+    width: 100%;
+    overflow-y: auto;
+    /* Enables vertical scrolling */
+}
+
+/* Custom scrollbar */
+.scroll-container::-webkit-scrollbar {
+    width: 3px;
+    /* Set width for vertical scrollbar */
+}
+
+/* Track */
+.scroll-container::-webkit-scrollbar-track {
+    background: #C79C20;
+    /* Light gray background */
+    border-radius: 10px;
+}
+
+/* Thumb */
+.scroll-container::-webkit-scrollbar-thumb {
+    background-color: #C79C20;
+    /* Darker color for thumb */
+    border-radius: 10px;
+    /* border: 2px solid #5F6318;  */
+    border: 2px solid #21392B;
+
+    /* Space around thumb */
+}
+
+/* Thumb on hover */
+.scroll-container::-webkit-scrollbar-thumb:hover {
+    background-color: #555;
+    /* Darker shade on hover */
+}
+
+/* promotion page css */
+
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modalContent {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    width: 545px;
+    border: 1px solid rgba(0, 0, 0, .2)
+}
+
+.bottombuttons {
+    background-color: rgb(255, 127, 30);
+    border: none;
+    padding: 4px 10px;
+    color: #fff;
+    border-radius: 7px;
+    font-size: 20px;
+}

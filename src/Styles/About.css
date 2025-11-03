@@ -1,0 +1,38 @@
+.abouttext {
+  line-height: 2 !important;
+  padding: 30px !important;
+}
+
+.aboutcolor {
+  background-color: #fff;
+  border: 1px solid #ffe198;
+  border-radius: 11px;
+}
+
+a {
+  color: #337ab7;
+  text-decoration: none;
+}
+
+/* .fa-play-circle:before {
+  content: \f144;
+} */
+
+.fa {
+  display: inline-block;
+  font: normal normal normal 14px/1 FontAwesome;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* .fa-volume-up:before {
+  content: \f028;
+} */
+
+/* .fas {
+  -webkit-font-smoothing: antialiased;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  line-height: 1;
+} */

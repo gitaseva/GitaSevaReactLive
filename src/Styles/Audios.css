@@ -1,0 +1,618 @@
+.audioBox {
+  text-align: center;
+  background-color: #ffffff;
+  border-radius: 7px;
+  padding: 20px;
+  height: 100%;
+  border: 1px solid #ffd186;
+}
+
+.audioBox p {
+  color: #595551;
+  font-size: 21px;
+  line-height: 25px;
+  margin-top: 20px;
+  font-style: normal;
+  height: 47px;
+  overflow: hidden;
+  margin-bottom: 0;
+}
+
+.cardbackground {
+  display: flex;
+  border-bottom: 1px solid #ffdd89;
+  margin: 0 0 15px 0;
+  padding: 0;
+}
+
+.listActive {
+  color: #ff2e12 !important;
+  cursor: pointer;
+  text-decoration: none;
+  /* padding: 0 10px; */
+  font-size: 16px;
+}
+
+.ebooks-nav-text {
+  cursor: pointer;
+  text-decoration: none;
+  padding: 0 10px;
+  font-size: 16px;
+  color: #545454 !important;
+}
+
+.audioBox:hover p {
+  color: #ff2e12;
+}
+
+.audioBoxlabel:hover label {
+  color: #ff2e12;
+}
+
+.discourseDiv {
+  width: 33%;
+  float: left;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.backcolor {
+  background-color: #ffa820;
+  border: none;
+  padding: 3px;
+  align-items: center;
+}
+
+.play-bar {
+  height: 35px;
+  float: left;
+  margin-right: 30px;
+  display: flex;
+  justify-content: flex-start;
+  flex: 1;
+  padding: 20px 0 0 0;
+}
+
+.play-bar span {
+  color: #ffffff;
+  font-size: 1.2em;
+  align-self: center;
+}
+
+.play-bar .bar-bg {
+  background-color: #f7ad2b;
+  width: 100%;
+  height: 5px;
+  border-radius: 10px;
+  align-self: center;
+  margin: 0 5px;
+}
+
+.play-bar .bar-bg .progress {
+  background-color: #ffffff;
+  height: 4px;
+  border-radius: 10px;
+  width: 0%;
+}
+
+.play-bar .bar-bgs {
+  background-color: #f7ad2b;
+  width: 100%;
+  height: 2px;
+  border-radius: 10px;
+  align-self: center;
+  margin: 0 5px;
+}
+
+.play-bar .bar-bgs .progresss {
+  background-color: #ffffff;
+  height: 4px;
+  border-radius: 10px;
+  width: 0%;
+}
+
+.lyrics-Data {
+  width: 75%;
+  float: left;
+  text-align: center;
+}
+
+.rabbit-lyrics {
+  position: relative;
+  height: 800px !important;
+  overflow-x: hidden;
+  max-height: 90%;
+  font-family: "ChanakyaUniBold";
+  overflow-y: scroll !important;
+  background-color: transparent !important;
+  border: 0px !important;
+  text-align: center;
+  cursor: pointer;
+}
+
+.rabbit-lyrics .line {
+  min-height: 1.5em;
+  color: inherit;
+  font-size: 25px;
+}
+
+.rabbit-lyrics__line--active {
+  background-color: transparent !important;
+  font-size: 25px !important;
+}
+
+.rabbit-lyrics__inline--active {
+  color: #fd7e35 !important;
+  font-size: 30px;
+  text-align: center;
+  font-family: "ChanakyaUni";
+  font-weight: 500;
+}
+
+.rabbit-lyrics .line:after {
+  content: " ";
+  font-size: 14px;
+  display: block;
+}
+
+/* .songSidebar {
+  background-color: #fff;
+} */
+
+.ralated-logo {
+  background: #ffc052;
+}
+
+.relatedaudiotitle {
+  background: #f5ad43;
+  color: #fff;
+  font-size: 1.5em;
+  text-align: center;
+}
+
+.songCategories {
+  height: 720px;
+  padding: 0px 15px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  overflow-y: scroll;
+  text-align: justify;
+  font-size: 22px;
+}
+
+.songCategoriesmobilesize {
+  height: calc(100vh - 55px);
+  padding: 0px 15px;
+  overflow-y: scroll;
+  text-align: justify;
+  width: 135%;
+  background-color: #fefaeb;
+}
+
+.songCategories button:hover,
+.songCategories button:focus {
+  box-shadow: none;
+  text-decoration: none;
+  background-color: none;
+}
+
+.songCategories::-webkit-scrollbar {
+  width: 5px;
+}
+
+.songCategories::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  box-shadow: inset 0 0 6px #fff6dd;
+  background-color: #f6af3e;
+  border: 1px solid #f6af3e;
+}
+
+.closeTab {
+  text-align: right;
+  margin: 6px 6px 0 0;
+  padding: 5px;
+}
+
+.playaudio {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.music-player {
+  width: 100%;
+  padding: 4px;
+  position: fixed;
+  bottom: 0;
+  z-index: 99999;
+  height: 55px;
+}
+
+.pravchanBox {
+  background-color: #ffffff;
+  border-radius: 7px;
+  padding: 15px 20px;
+  height: 100%;
+  border: 1px solid #ffd186;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.pravchanBox p {
+  color: #595551;
+  font-size: 20px;
+  line-height: 25px;
+  font-style: normal;
+  margin-bottom: 0;
+  font-family: 'ChanakyaUniBold';
+  cursor: pointer;
+  /* padding-left: 5px; */
+}
+
+.pravchanBox label {
+  color: #595551;
+  font-size: 20px;
+  font-style: normal;
+  line-height: 25px;
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+.pravchanBox:hover label {
+  color: #d11501;
+}
+
+.pravchanBox:hover p {
+  color: #d11501;
+}
+
+.audio-item-icon {
+  margin-right: 15px;
+}
+
+.audio-item-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.audio-item-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  padding: 0;
+  font-family: "ChanakyaUniBold";
+  color: #000;
+}
+
+.audio-item-description {
+  display: block;
+  margin-top: 4px;
+  font-size: 16px;
+  color: #595551;
+}
+
+.audio-item-length {
+  display: block;
+  margin-top: 4px;
+  font-size: 16px;
+  color: #595551;
+}
+
+.audio-play-button-container {
+  padding-left: 5px;
+}
+
+.buttonres {
+  margin-left: 10px;
+  text-align: right;
+}
+
+.audioicon {
+  height: 52px;
+  margin-right: 10px;
+}
+
+.audiolist {
+  padding-left: 200px;
+  text-align: right;
+}
+
+.downloadbtn {
+  width: 40px;
+}
+
+.playbtn {
+  width: 40px;
+  margin-right: 10px;
+}
+
+.btns {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+
+.volume-slider::-webkit-slider-runnable-track {
+  height: 2px;
+  background: #fff;
+  /* Green gradient */
+  border-radius: 5px;
+  /* Rounded corners */
+}
+
+/* Thumb (slider handle) styling */
+.volume-slider::-webkit-slider-thumb {
+  border-radius: 50%;
+  /* Make thumb circular */
+  cursor: pointer;
+  margin: -5px 0 0 0;
+}
+
+/* Container styling */
+.volume-slider {
+  -webkit-appearance: none;
+  /* Remove default styling */
+  width: 100%;
+  /* Adjust width */
+  height: 8px;
+  /* Adjust track height */
+  /* background: linear-gradient(to right, #4caf50, #8bc34a); */
+  /* Track color */
+  border-radius: 5px;
+  /* Rounded corners */
+  outline: none;
+  transition: background 0.3s ease-in-out;
+}
+
+/* Thumb (slider handle) styling */
+.volume-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  /* Remove default appearance */
+  appearance: none;
+  width: 12px;
+  /* Adjust thumb width */
+  height: 12px;
+  /* Adjust thumb height */
+  background: #ffffff;
+  /* Thumb color */
+  border-radius: 50%;
+  /* Make thumb circular */
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease-in-out;
+}
+
+.volume-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+  /* Enlarge thumb on hover */
+}
+
+/* Firefox equivalent styles */
+.volume-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background: #ffffff;
+  border: 2px solid #4caf50;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.volume-slider::-moz-range-track {
+  height: 8px;
+  background: linear-gradient(to right, #4caf50, #8bc34a);
+  border-radius: 5px;
+}
+
+.audios-header {
+  width: 100%;
+  margin-top: -175px;
+  background: none;
+  background-color: #ffedbc;
+  height: 240px;
+  border-bottom: 2px solid #fff;
+  padding-top: 0;
+}
+
+.audio-header-container {
+  font-size: 36px;
+  font-weight: 700;
+  color: rgb(209, 21, 1);
+  top: 155px;
+  font-family: "ChanakyaUniBold";
+}
+
+.breadcrumb-links {
+  font-size: 19px;
+  font-weight: 600;
+  color: #2d2a29;
+  margin-top: -8px;
+}
+
+.breadcrumb-links a {
+  margin-right: 4px;
+  color: #2d2a29;
+}
+
+.author-breadcrumb {
+  margin-right: 8px;
+  color: #2d2a29;
+}
+
+.current-page-breadcrumb {
+  color: #2d2a29;
+}
+
+.audios-page-container {
+  user-select: none;
+  background-color: rgb(255, 246, 225);
+  padding: 1px 0 3% 0;
+}
+
+.pagecontentbackground {
+  background-color: #fff6e1;
+}
+
+.sidebar-container {
+  display: block;
+  padding: 16px;
+  border-radius: 4px;
+  background: #fffaf0;
+  box-shadow: 0 0 7px 1px #f5deb1;
+  font-family: "ChanakyaUni";
+  height: 100%;
+}
+
+.filter-header {
+  cursor: pointer;
+}
+
+.filter-options-container {
+  background-color: #fffaec;
+}
+
+.filter-accordion-summary {
+  height: 0;
+  background: #fffaec;
+  min-height: 20px;
+}
+
+.audio-list-title {
+  padding: 5px 0 10px 0;
+}
+
+.filter-accordion-details {
+  display: block;
+  background: #fffaf0;
+}
+
+.hidden-accordion {
+  display: none;
+}
+
+.preacher-summary {
+  min-height: 39px;
+  margin: 0 0 -7px 0;
+}
+
+.preacher-details {
+  padding: 0;
+}
+
+.author-list-ul {
+  margin: 5px 0 0 0;
+}
+
+.author-name {
+  font-size: 21px;
+  cursor: pointer;
+  font-weight: 400;
+  color: #545454;
+  font-family: "ChanakyaUni";
+}
+
+.lyrics-summary {
+  min-height: 39px;
+  margin: 0 0 -7px 0;
+}
+
+.lyrics-details {
+  padding: 0;
+  margin-top: 5px;
+}
+
+.lyrics-type-list {
+  margin: 0;
+}
+
+.lyrics-option {
+  cursor: pointer;
+  font-size: 21px;
+  font-weight: 400;
+  font-family: "ChanakyaUni";
+  color: #545454;
+}
+
+.active-lyrics {
+  color: #ff2e12;
+}
+
+.audios-list-container {
+  display: block;
+  padding: 16px;
+  border-radius: 4px;
+  background: rgb(255, 250, 240);
+  box-shadow: rgb(245, 222, 177) 0px 0px 7px 1px;
+  height: 100%;
+  font-family: "ChanakyaUni";
+}
+
+.total-records-container {
+  margin-top: 10px;
+}
+
+.total-records-text {
+  font-family: "ChanakyaUni";
+  font-size: 20px;
+}
+
+.sort-container {
+  text-align: right;
+}
+
+.sort-options {
+  text-align: right;
+}
+
+.sort-select {
+  width: 178px;
+  background-color: rgb(255, 242, 213);
+}
+
+.pagination-container {
+  margin-top: 30px;
+}
+
+.hidden-pagination {
+  display: none;
+}
+
+.audiosBox {
+  background-color: #ffffff;
+  border-radius: 7px;
+  padding: 15px 20px;
+  height: 100%;
+  border: 1px solid #ffd186;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.audiosBox p {
+  color: #595551;
+  font-size: 20px;
+  line-height: 25px;
+  font-style: normal;
+  margin-bottom: 0;
+  font-family: 'ChanakyaUniBold';
+  cursor: pointer;
+}
+
+.audiosBox label {
+  color: #595551;
+  font-size: 20px;
+  font-style: normal;
+  line-height: 25px;
+  margin-bottom: 0;
+  cursor: pointer;
+}
+
+.audiosBox:hover label {
+  color: #d11501;
+}
+
+.audiosBox:hover p {
+  color: #d11501;
+}

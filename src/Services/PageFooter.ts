@@ -1,0 +1,18 @@
+import { ApiUtility } from "./ApiUtility";
+
+class FooterService {
+  footerauthorRoute = "/api/authors?lang=";
+
+  getauthorData = (lang: string, authorfor: string, limit: number) => {
+    return ApiUtility.get(
+      this.footerauthorRoute +
+        lang +
+        "&authorFor=" +
+        authorfor +
+        "&limit=" +
+        limit
+    );
+  };
+}
+
+export default new FooterService();

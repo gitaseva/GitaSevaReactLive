@@ -1,0 +1,106 @@
+.daily-satsang-container {
+  margin-bottom: 20px;
+}
+
+.daily-satsang-header {
+  font-size: 25px;
+  font-weight: 600;
+  padding-top: 3px;
+  margin-bottom: 4px;
+  text-align: left;
+}
+
+.daily-satsang-box {
+  background-color: #ffffff;
+  border-radius: 7px;
+  padding: 15px 20px;
+  height: 100%;
+  border: 1px solid #ffd186;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.daily-satsang-icon {
+  height: 52px;
+  margin-right: 18px;
+  display: flex;
+  align-items: center;
+}
+
+.daily-satsang-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.daily-satsang-title {
+  color: #595551;
+  font-size: 20px;
+  line-height: 25px;
+  font-style: normal;
+  margin-bottom: 0;
+  font-family: 'ChanakyaUniBold';
+  font-weight: 600;
+  margin-top: 0;
+  overflow: hidden;
+}
+
+.daily-satsang-description {
+  color: #595551;
+  font-size: 18px;
+  font-style: normal;
+  line-height: 22px;
+  margin-bottom: 0;
+  margin-top: 2px;
+  overflow: hidden;
+}
+
+.daily-satsang-time {
+  color: #595551;
+  font-size: 16px;
+  font-style: normal;
+  line-height: 20px;
+  margin-bottom: 0;
+  margin-top: 2px;
+  display: block;
+}
+
+.daily-satsang-btns {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  gap: 10px;
+}
+
+.daily-satsang-downloadbtn {
+  width: 40px;
+}
+
+.daily-satsang-playbtn {
+  width: 40px;
+  margin-right: 10px;
+}
+
+.daily-satsang-box:hover .daily-satsang-title {
+  color: #d11501;
+}
+
+@media (max-width: 600px) {
+  .daily-satsang-box {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 10px;
+  }
+  .daily-satsang-btns {
+    flex-direction: row;
+    justify-content: flex-end;
+    margin-left: 0;
+    margin-top: 8px;
+  }
+  .daily-satsang-title {
+    font-size: 18px;
+  }
+} 
